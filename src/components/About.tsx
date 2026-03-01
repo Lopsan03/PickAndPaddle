@@ -53,18 +53,21 @@ export default function About() {
               </p>
             </div>
 
-            <div className="grid grid-cols-3 gap-8 mt-12">
-              <div>
-                <p className="text-4xl font-bold text-white">12</p>
-                <p className="text-xs text-white/50 uppercase tracking-widest mt-1">Canchas Totales</p>
-              </div>
-              <div>
-                <p className="text-4xl font-bold text-white">2</p>
-                <p className="text-xs text-white/50 uppercase tracking-widest mt-1">Deportes</p>
-              </div>
-              <div>
-                <p className="text-4xl font-bold text-white">100%</p>
-                <p className="text-xs text-white/50 uppercase tracking-widest mt-1">Pasión</p>
+            <div className="glass-card mt-12 overflow-hidden">
+              <div className="grid grid-cols-1 md:grid-cols-3">
+                {[
+                  { label: "Canchas Totales", value: "12" },
+                  { label: "Deportes", value: "2" },
+                  { label: "Pasión", value: "100%" }
+                ].map((stat, i) => (
+                  <div
+                    key={i}
+                    className={`p-6 text-center ${i < 2 ? "border-b border-white/25 md:border-b-0 md:border-r" : ""} md:border-white/25`}
+                  >
+                    <p className="text-4xl font-bold text-white">{stat.value}</p>
+                    <p className="text-xs text-white/50 uppercase tracking-widest mt-1">{stat.label}</p>
+                  </div>
+                ))}
               </div>
             </div>
           </motion.div>

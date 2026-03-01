@@ -1,12 +1,14 @@
 import { motion } from "motion/react";
 import { CheckCircle2, Calendar } from "lucide-react";
+import canchaPaddle from "../../images/canchaPaddle.avif";
+import canchaPickleBall from "../../images/canchaPickleBall.png";
 
 export default function Courts() {
   const courts = [
     {
       title: "Canchas de Pádel",
       count: "8 Canchas",
-      image: "https://images.unsplash.com/photo-1626224580175-340ad0e3a766?q=80&w=1000&auto=format&fit=crop",
+      image: canchaPaddle,
       features: [
         "Canchas profesionales",
         "Iluminación LED",
@@ -19,7 +21,7 @@ export default function Courts() {
     {
       title: "Canchas de Pickleball",
       count: "4 Canchas",
-      image: "https://images.unsplash.com/photo-1612872086822-4421f172c21c?q=80&w=1000&auto=format&fit=crop",
+      image: canchaPickleBall,
       features: [
         "Canchas dedicadas",
         "Superficie profesional",
@@ -57,7 +59,6 @@ export default function Courts() {
                   src={court.image}
                   alt={court.title}
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
-                  referrerPolicy="no-referrer"
                 />
                 <div className="absolute top-4 right-4 bg-brand-green text-brand-dark font-bold px-4 py-1 rounded-full text-sm">
                   {court.count}
@@ -82,18 +83,22 @@ export default function Courts() {
           ))}
         </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-12">
-          {[
-            { label: "Canchas Totales", value: "12" },
-            { label: "Días a la Semana", value: "7" },
-            { label: "Horas de Operación", value: "14+" },
-            { label: "Diversión Garantizada", value: "∞" }
-          ].map((stat, i) => (
-            <div key={i} className="glass-card p-6 text-center">
-              <p className="text-3xl font-bold text-white mb-1">{stat.value}</p>
-              <p className="text-[10px] uppercase tracking-widest text-white/40">{stat.label}</p>
-            </div>
-          ))}
+        <div className="glass-card mt-12 overflow-hidden">
+          <div className="grid grid-cols-1 md:grid-cols-3">
+            {[
+              { label: "Canchas Totales", value: "12" },
+              { label: "Deportes", value: "2" },
+              { label: "Pasión", value: "100%" }
+            ].map((stat, i) => (
+              <div
+                key={i}
+                className={`p-6 text-center ${i < 2 ? "border-b border-white/25 md:border-b-0 md:border-r" : ""} md:border-white/25`}
+              >
+                <p className="text-3xl font-bold text-white mb-1">{stat.value}</p>
+                <p className="text-[10px] uppercase tracking-widest text-white/40">{stat.label}</p>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </section>

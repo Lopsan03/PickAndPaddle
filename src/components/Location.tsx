@@ -21,7 +21,7 @@ export default function Location() {
             className="rounded-3xl overflow-hidden h-[500px] border border-white/10"
           >
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3594.381395567341!2d-100.4194444!3d25.7247222!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8662970000000001%3A0x0!2zMjXCsDQzJzI5LjAiTiAxMDDCsDI1JzA5LjkiVw!5e0!3m2!1ses-419!2smx!4v1710000000000!5m2!1ses-419!2smx"
+              src="https://www.google.com/maps?q=Pick+and+Padel+Community&z=18&output=embed"
               width="100%"
               height="100%"
               style={{ border: 0, filter: 'invert(90%) hue-rotate(180deg) brightness(0.8)' }}
@@ -46,7 +46,7 @@ export default function Location() {
                 <p className="text-white/60 mb-4">
                   Av. Valle de Cumbres & Alejandro de Rodas, Cumbres, 66035 Mitras Poniente, N.L.
                 </p>
-                <a href="https://maps.google.com" target="_blank" className="text-brand-green font-bold text-sm flex items-center gap-2 hover:underline">
+                <a href="https://www.google.com/maps/search/?api=1&query=Pick+and+Padel+Community" target="_blank" rel="noreferrer" className="text-brand-green font-bold text-sm flex items-center gap-2 hover:underline">
                   Ver en Maps <ExternalLink size={14} />
                 </a>
               </div>

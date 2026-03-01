@@ -1,5 +1,6 @@
 import { motion } from "motion/react";
 import { Calendar, MessageCircle, MapPin } from "lucide-react";
+import paddleBackground from "../../images/paddleBackground2.avif";
 
 export default function Hero() {
   return (
@@ -7,10 +8,9 @@ export default function Hero() {
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
         <img
-          src="https://images.unsplash.com/photo-1626224580175-340ad0e3a766?q=80&w=2070&auto=format&fit=crop"
+          src={paddleBackground}
           alt="Padel Court"
           className="w-full h-full object-cover"
-          referrerPolicy="no-referrer"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-brand-dark/80 via-brand-dark/60 to-brand-dark"></div>
       </div>
